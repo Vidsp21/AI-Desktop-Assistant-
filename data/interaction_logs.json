@@ -1,0 +1,201 @@
+{
+  "interactions": [
+    {
+      "command": "open chrome",
+      "intent": "open_application",
+      "timestamp": "2026-01-06T19:41:29.151383"
+    },
+    {
+      "command": "can you open youtube",
+      "intent": "open_website",
+      "timestamp": "2026-01-06T19:42:54.125588"
+    },
+    {
+      "command": "open spotify",
+      "intent": "unknown",
+      "timestamp": "2026-01-06T19:43:12.748754"
+    },
+    {
+      "command": "open spotify and play a song",
+      "intent": "unknown",
+      "timestamp": "2026-01-06T19:43:23.143417"
+    },
+    {
+      "command": "open google and search",
+      "intent": "open_website",
+      "timestamp": "2026-01-06T19:43:31.074283"
+    },
+    {
+      "command": "open google and search ai/ml",
+      "intent": "open_website",
+      "timestamp": "2026-01-06T19:43:51.318904"
+    },
+    {
+      "command": "ok not",
+      "intent": "unknown",
+      "timestamp": "2026-01-06T19:43:59.020354"
+    },
+    {
+      "command": "text",
+      "intent": "unknown",
+      "timestamp": "2026-01-06T19:44:07.108817"
+    },
+    {
+      "command": "text from",
+      "intent": "unknown",
+      "timestamp": "2026-01-06T19:44:11.184706"
+    },
+    {
+      "command": "how to stop",
+      "intent": "search_web",
+      "timestamp": "2026-01-06T19:44:16.751833"
+    },
+    {
+      "command": "wooden style",
+      "intent": "unknown",
+      "timestamp": "2026-01-06T19:44:26.756764"
+    },
+    {
+      "command": "albert",
+      "intent": "unknown",
+      "timestamp": "2026-01-06T19:44:32.626627"
+    },
+    {
+      "command": "albert einstein",
+      "intent": "unknown",
+      "timestamp": "2026-01-06T19:44:42.919759"
+    },
+    {
+      "command": "machine learning",
+      "intent": "unknown",
+      "timestamp": "2026-01-06T19:44:46.845410"
+    },
+    {
+      "command": "machine learning",
+      "intent": "unknown",
+      "timestamp": "2026-01-06T19:44:51.652409"
+    },
+    {
+      "command": "help",
+      "intent": "help",
+      "timestamp": "2026-01-06T19:45:01.107681"
+    },
+    {
+      "command": "help",
+      "intent": "help",
+      "timestamp": "2026-01-06T19:45:13.796115"
+    },
+    {
+      "command": "search for python tutorial",
+      "intent": "search_web",
+      "timestamp": "2026-01-06T19:45:20.021366"
+    },
+    {
+      "command": "shabash mere se",
+      "intent": "unknown",
+      "timestamp": "2026-01-06T19:45:27.384581"
+    },
+    {
+      "command": "karenge add",
+      "intent": "unknown",
+      "timestamp": "2026-01-06T19:45:45.014425"
+    },
+    {
+      "command": "open calculator",
+      "intent": "open_application",
+      "timestamp": "2026-01-06T19:45:49.419330"
+    },
+    {
+      "command": "are vah",
+      "intent": "unknown",
+      "timestamp": "2026-01-06T19:45:53.420408"
+    },
+    {
+      "command": "stop",
+      "intent": "unknown",
+      "timestamp": "2026-01-06T19:45:56.788284"
+    },
+    {
+      "command": "open notepad",
+      "intent": "open_application",
+      "timestamp": "2026-01-06T19:46:04.898332"
+    },
+    {
+      "command": "open youtube",
+      "intent": "open_website",
+      "timestamp": "2026-01-06T19:46:19.542173"
+    },
+    {
+      "command": "python news",
+      "intent": "unknown",
+      "timestamp": "2026-01-06T19:46:30.000396"
+    },
+    {
+      "command": "weekday yun bola open youtube",
+      "intent": "open_website",
+      "timestamp": "2026-01-06T19:46:35.047251"
+    },
+    {
+      "command": "open youtube bola open youtube",
+      "intent": "open_website",
+      "timestamp": "2026-01-06T19:46:45.313207"
+    },
+    {
+      "command": "open youtube",
+      "intent": "open_website",
+      "timestamp": "2026-01-06T19:46:52.916141"
+    },
+    {
+      "command": "stop",
+      "intent": "unknown",
+      "timestamp": "2026-01-06T19:47:19.880917"
+    },
+    {
+      "command": "hello",
+      "intent": "greeting",
+      "timestamp": "2026-01-06T19:48:47.277901"
+    },
+    {
+      "command": "what time is",
+      "intent": "time_query",
+      "timestamp": "2026-01-06T19:48:52.307132"
+    },
+    {
+      "command": "oh nice real time",
+      "intent": "unknown",
+      "timestamp": "2026-01-06T19:49:00.085123"
+    },
+    {
+      "command": "what is today's date",
+      "intent": "search_web",
+      "timestamp": "2026-01-06T19:49:04.813178"
+    },
+    {
+      "command": "good bye",
+      "intent": "farewell",
+      "timestamp": "2026-01-06T19:49:33.111127"
+    }
+  ],
+  "preferences": {
+    "favorite_intents": [
+      "unknown",
+      "open_website",
+      "open_application",
+      "search_web",
+      "help"
+    ],
+    "active_hours": [
+      19
+    ],
+    "favorite_apps": [
+      "open",
+      "chrome",
+      "calculator"
+    ],
+    "favorite_websites": [
+      "open",
+      "youtube",
+      "google"
+    ]
+  }
+}

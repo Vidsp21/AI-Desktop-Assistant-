@@ -1,0 +1,14 @@
+{
+  "name": "User",
+  "created_at": "2026-01-06T00:00:00",
+  "preferences": {
+    "voice_rate": 175,
+    "voice_volume": 0.9,
+    "voice_enabled": true
+  },
+  "settings": {
+    "auto_save": true,
+    "log_interactions": true,
+    "enable_ml": true
+  }
+}
